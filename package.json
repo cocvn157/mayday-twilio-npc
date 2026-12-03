@@ -1,0 +1,36 @@
+{
+  "name": "mayday-twilio-npc",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Mayday Capsule 79 — Orbital re-entry Voice NPC built on Twilio ConversationRelay with AbortController barge-in, 4-channel DTMF patch-bay commands, deterministic spacecraft telemetry physics, and KSC Flight Console.",
+  "license": "MIT",
+  "scripts": {
+    "dev:server": "tsx watch server/index.ts",
+    "dev:web": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "start": "tsx server/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@fontsource/ibm-plex-sans": "^5.2.5",
+    "lucide-react": "^0.544.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.10",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^4.5.2",
+    "playwright-core": "^1.54.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
